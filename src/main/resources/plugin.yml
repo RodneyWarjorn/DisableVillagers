@@ -1,0 +1,6 @@
+name: DisableVillagers
+version: ${project.version}
+main: club.warjorn.disablevillagers.DisableVillagers
+api-version: "1.21"
+description: A plugin to disable villagers
+author: Rodney

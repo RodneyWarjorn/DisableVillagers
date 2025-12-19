@@ -1,0 +1,6 @@
+# Configuration for DisableVillagers plugin
+# Set to true to disable villagers in that world
+worlds:
+  world: true
+  world_nether: false
+  world_the_end: false
